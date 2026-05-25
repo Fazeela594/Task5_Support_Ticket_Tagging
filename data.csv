@@ -1,0 +1,20 @@
+ticket,tag
+"i cannot login to my account",account_issue
+"password not working",account_issue
+"unable to sign in",account_issue
+"login failed again",account_issue
+"reset my password please",account_help
+"how to change password",account_help
+"forgot my password",account_help
+"payment failed during checkout",billing_issue
+"transaction not successful",billing_issue
+"money deducted but order not placed",billing_issue
+"refund not received yet",billing_issue
+"need refund for order",billing_help
+"subscription charged twice",billing_issue
+"app is crashing when opening",bug_issue
+"app keeps closing automatically",bug_issue
+"screen freeze problem",bug_issue
+"application not responding",bug_issue
+"how to cancel subscription",billing_help
+"want to upgrade plan",billing_help
